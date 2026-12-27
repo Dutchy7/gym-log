@@ -486,6 +486,7 @@ function vEx(){
   var en=ensureEntry(e),prev=lastBefore(e);
   var h='<div class="bar-top"><button class="btn sm" data-act="closeex" aria-label="Back to workout">Back</button><div class="grow"><h2>'+esc(e.name)+'</h2><div class="small mute">Muscles: '+esc(e.muscle)+'</div></div></div><div class="stack">';
   h+='<div class="seg"><button data-act="exv" data-v="log" aria-pressed="'+(ui.exView==='log')+'">Log</button><button data-act="exv" data-v="hist" aria-pressed="'+(ui.exView==='hist')+'">History</button></div>';
+  h+='<a class="btn" href="https://www.youtube.com/results?search_query='+encodeURIComponent(e.name+' form tutorial')+'" target="_blank" rel="noopener">Watch form video</a>';
   if(ui.exView==='log'){
     h+='<div class="timer" id="tbox"><div><div class="small">Rest between sets</div><div class="t" id="tm">'+fmtT(e.rest)+'</div></div><button class="btn" id="tbtn" data-act="timer">Start rest</button></div>';
     h+='<div class="card stack"><div class="row small mute" style="padding-left:38px"><span class="grow" style="text-align:center">Reps</span><span class="grow" style="text-align:center">Weight (kg)</span><span style="width:44px"></span></div>';
